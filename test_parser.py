@@ -3,8 +3,8 @@ from pathlib import Path
 
 from commit_parser import find_ai_mentions, format_minutes, load_folder, parse_text
 
-HERE = Path(__file__).parent
-EXAMPLE = HERE / "ps4b-emaillocalpart-githubusername.txt"
+SAMPLE = Path(__file__).parent / "sample-data" / "ps4b"
+EXAMPLE = SAMPLE / "ps4b-emaillocalpart-githubusername.txt"
 
 TAIL = """* e8ea3e4:2026-11-15 23:02:37 -0500:jdoe:jdoe-gh:[Classroom 50] Open Feedback PR (gh student accept)
 |
@@ -13,9 +13,9 @@ TAIL = """* e8ea3e4:2026-11-15 23:02:37 -0500:jdoe:jdoe-gh:[Classroom 50] Open F
 """
 
 
-def make(*commits: tuple[str, str]) -> str:
-    """commits: (time, message) newest first."""
-    lines = [f"* abc{i:04x}:{t}:jdoe:Jane Doe:{m}\n| " for i, (t, m) in enumerate(commits)]
+def make(*time_message_newest_first: tuple[str, str]) -> str:
+    lines = [f"* abc{i:04x}:{t}:jdoe:Jane Doe:{m}\n| "
+             for i, (t, m) in enumerate(time_message_newest_first)]
     return "\n".join(lines) + ("\n" if lines else "") + TAIL
 
 
@@ -25,7 +25,7 @@ def sub(raw: str):
 
 class ExampleFile(unittest.TestCase):
     def test_example(self):
-        s = next(x for x in load_folder(HERE) if x.path == EXAMPLE)
+        s = next(x for x in load_folder(SAMPLE) if x.path == EXAMPLE)
         self.assertEqual(s.count, 1)
         self.assertEqual(s.minutes, 0)
         self.assertEqual(format_minutes(s.minutes), "0m")

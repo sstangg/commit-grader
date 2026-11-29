@@ -1,0 +1,10 @@
+* 000a000:2026-11-20 22:10:04 -0500:apark3:Ada Park:Fix off-by-one in serialize_int
+| 
+* 000a001:2026-11-19 18:02:51 -0500:apark3:Ada Park:Add tests for float edge cases
+| 
+* 000a002:2026-11-17 09:15:00 -0500:apark3:Ada Park:Start serialize functions
+| 
+* e8ea3e4:2026-11-15 23:02:37 -0500:apark3:adapark:[Classroom 50] Open Feedback PR (gh student accept)
+| 
+| [skip ci]
+* be01061:2026-11-15 23:02:33 -0500:apark3:adapark:Initial commit

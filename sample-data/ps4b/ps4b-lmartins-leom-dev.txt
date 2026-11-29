@@ -1,0 +1,8 @@
+* 000a000:2026-11-16 00:50:10 -0500:lmartins:Leo Martins:Finish all parts, asked Chat-GPT about endianness
+| 
+* 000a001:2026-11-16 00:05:44 -0500:lmartins:Leo Martins:WIP
+| 
+* e8ea3e4:2026-11-15 23:02:37 -0500:lmartins:leom-dev:[Classroom 50] Open Feedback PR (gh student accept)
+| 
+| [skip ci]
+* be01061:2026-11-15 23:02:33 -0500:lmartins:leom-dev:Initial commit
