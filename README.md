@@ -22,7 +22,7 @@ python3 -m unittest test_parser test_theme  # test
 |---|---|
 | 🔍 **Search** | by name, email local part or GitHub username |
 | 🔢 **Count** | student commits, excluding `[Classroom 50]` and everything below it |
-| ⏱ **Time** | top commit − earliest counted commit |
+| ⏱ **Time** | top commit − earliest counted commit, excluding `[Classroom 50]` and everything below it |
 | 🚩 **Flag** | ◆ ≤ 30m · ▲ ≤ 1h · ● ≤ 1h 30m · ✦ AI mention |
 | 📄 **Read** | full log; message text bright, metadata gray |
 
